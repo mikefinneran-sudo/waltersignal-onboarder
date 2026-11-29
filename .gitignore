@@ -2,3 +2,4 @@ results/*/system.md
 results/*/grade/*.prompt
 results/*/convo/*.prompt
 tests/results/**/*.err
+tests/results/*/.calls/

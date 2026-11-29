@@ -4,8 +4,17 @@
 # All three run on existing subscriptions through each vendor's CLI. No API keys.
 # Each runs from an empty directory with a hard timeout; a hang returns nothing, never blocks.
 set -uo pipefail
-g=$1; d=$(mktemp -d); cd $d
+g=$1
 T=${LLM_TIMEOUT:-300}
+# Per-grader call cap. tests/run.sh and quality.sh export LLM_LEDGER (a fresh directory per invocation).
+# Each call atomically drops a marker, counts this grader's markers, and refuses if over the cap, so
+# concurrent xargs -P jobs can never exceed it. Cap: CAP_<grader>, else CAP, else 60. No ledger, no cap.
+if [[ -n ${LLM_LEDGER:-} ]]; then
+  mkdir -p $LLM_LEDGER; capv=CAP_$g; cap=${(P)capv:-${CAP:-60}}
+  mark=$(mktemp "$LLM_LEDGER/$g.XXXXXX"); marks=($LLM_LEDGER/$g.*(N))
+  if (( ${#marks} > cap )); then rm -f $mark; echo "llm.sh: $g call cap $cap reached" >&2; exit 3; fi
+fi
+d=$(mktemp -d); cd $d
 case $g in
   codex)  timeout $T codex exec --skip-git-repo-check -s read-only --ephemeral -o $d/last.txt - < /dev/stdin >/dev/null 2>$d/err; rc=$?; cat $d/last.txt > $d/out 2>/dev/null;;
   gemini) p=$(cat); timeout $T agy -p "$p" --model gemini-4-neon-high --print-timeout ${T}s < /dev/null >$d/out 2>$d/err; rc=$?;;

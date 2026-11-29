@@ -1,6 +1,7 @@
 #!/bin/zsh
 # Grades one unit (one or more files) against one rubric section with one non-Claude grader.
 # Usage: judge.sh <results-dir> <grader> <label> <SECTION> <file>...
+# Optional 6th arg: the unit's fingerprint (lib/plan.py); written to <label>.fp only after a non-empty .txt.
 # Writes <results-dir>/judge/<grader>/<label>.txt: one "ID: PASS|FAIL|NA | reason" line per criterion.
 set -uo pipefail
 res=$1 g=$2 label=$3 section=$4; files=(${=5})
@@ -15,3 +16,5 @@ mkdir -p $res/judge/$g
   for f in $files; do echo "----- ${f:t} -----"; cat $f; done
 } > $res/judge/$g/$label.prompt
 $TESTS/lib/llm.sh $g < $res/judge/$g/$label.prompt | grep -E '^[A-Z]+[0-9]+: (PASS|FAIL|NA)' > $res/judge/$g/$label.txt
+[[ -n ${6:-} && -s $res/judge/$g/$label.txt ]] && print -r -- $6 > $res/judge/$g/$label.fp
+exit 0

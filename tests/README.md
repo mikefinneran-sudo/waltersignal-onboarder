@@ -19,6 +19,32 @@ never invents an answer, routes what it cannot answer to the right title, and pa
 
 Every question is asked three times, because the same question can get a different answer.
 
+## Cost Controls
+
+The graders (codex, gemini, grok) run on weekly subscription limits, so the harness is cheap by default.
+
+| Setting | Effect |
+|---|---|
+| `CAP=60` | Maximum calls per grader per invocation. `CAP_<grader>` (for example `CAP_grok=20`) overrides it for one grader. Enforced in `lib/llm.sh` through a ledger of marker files in `results/<label>/.calls/<UTC timestamp>/`, so parallel jobs cannot exceed it. A capped call exits 3 and shows up as UNGRADED or ERR. Calling `llm.sh` directly (no ledger) has no cap. |
+| plan check | Before any model call, `run.sh` and `quality.sh` print `grader <g>: planned <P> calls, cap <C>`. If any plan exceeds its cap they print `ABORT: planned calls exceed cap` and exit non-zero. |
+| `FORCE=1` | Run anyway; `llm.sh` still stops each grader at its cap. |
+| `DRY_RUN=1` | Build the prompt, print the plan (per-grader counts, onboarder calls, units or questions to grade) and exit 0 with zero grader and zero `claude` calls. |
+| `SAMPLE=5` | `run.sh` asks this many questions (`all` asks every one). The pick is stratified: every category present (T, A, P, C, R) gets one before any gets a second; if `SAMPLE` is below the category count it takes the first categories in the order T, A, P, C, R. Deterministic for a given `SEED` (default 1). `out/` and `grade/` are cleared at the start of each run. |
+| `FULL=1` | `quality.sh` regrades every unit and grader pair. |
+
+Planned calls: `run.sh` with `GRADER=twostage` gives `FIRST` and `SECOND` each `SAMPLE x RUNS + CONVOS`; a single grader gets the same; the onboarder gets `SAMPLE x RUNS + 8 x CONVOS`.
+
+`quality.sh` keeps `results/<label>/judge/` between runs. After each successful judge call it writes the unit's
+fingerprint to `judge/<grader>/<unit>.fp`. A unit and grader pair is regraded only if its `.fp` is missing or
+different, or its `.txt` is missing or empty. `results/<label>/graded-commit` records the folder's git commit at the last grading.
+
+**Fingerprint scope.** The fingerprint hashes the unit's files (in `lib/units.tsv` order), the text of its rubric
+section, and the grader name. It deliberately leaves out `system.md` (the whole folder, used only for fact checks);
+otherwise any edit would invalidate every unit. A change to one file therefore does not regrade units that only
+mention it as background. Use `FULL=1` after a folder-wide change.
+
+Run `zsh tests/selftest.sh` to check all of this with stub CLIs (no real model is called).
+
 ## Question Categories
 
 | Code | Category | Passes When |
@@ -52,7 +78,7 @@ tests/run.sh path/to/folder other     # test another folder; results go to tests
 RUNS=1 CONVOS=1 tests/run.sh          # a quicker, cheaper pass
 ```
 
-A full run makes about 200 model calls. Any grade line that is neither PASS nor FAIL is a grader
+A default run asks 5 sampled questions (`SAMPLE=all` asks all 13) and is capped at 60 calls per grader. Any grade line that is neither PASS nor FAIL is a grader
 call that failed, and `score.sh` lists it as UNGRADED so it can be regraded.
 
 ## Scores
