@@ -1,0 +1,14 @@
+Only the eight Must checks decide the day. Should and Could lines never block it (`reference/expectations.md`, "The Pass Rule").
+
+1. Explain the four Core Philosophy parts and organized persistence in your own words (`reference/the-message.md`).
+2. Explain how you are paid in your own words: monthly pay is commission only, and the quarterly bonus at 90%, 100%, and 130% of the quarter's quota (`reference/compensation.md`).
+3. Submit a campaign draft: target list, message, follow-up sequence (`reference/campaign.md`).
+4. Have all 8 tools open on your own computer (`reference/tools.md`).
+5. Have 5 questions on your list (`reference/question-log.md`).
+6. Describe a good-fit client in two sentences: size, situation, decider, champion (`reference/clients.md`).
+7. Say the 30-second pitch with its one idea, the Brennan Mechanical proof, and the closing question (`reference/the-message.md`).
+8. Name at least 3 never-say items (`reference/the-message.md`, "Never Say This").
+
+Wording isn't graded on the explanations, only meaning. If a check is missed, the Head of Sales shows you the right way once and you repeat only that one.
+
+The one block that matters next is Block 1. Read "Core Philosophy" in `reference/the-message.md`, then open the tools. Everything else in the plan comes after that.

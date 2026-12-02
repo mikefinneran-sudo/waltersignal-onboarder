@@ -1,0 +1,14 @@
+Take one block at a time. Block 1 (9:00 to 11:00 AM) is the one that matters next, and its goal is simple: explain the company and product in your own words, and open all 8 tools (`reference/first-day.md`, "The Four Blocks").
+
+1. **Welcome call with the Head of Sales at 9:00.** Say what you've sold before, to whom, and what you want to learn.
+2. **Read two sections of `reference/the-message.md`:** "Core Philosophy" and "Company and Product Overview." The ideas to explain back in your own words:
+   - Transparency
+   - Useful implementations, proven on the client's own numbers
+   - Client-owned applications
+   - No mandatory monthly fees
+   - Sales is organized persistence
+3. **Meet the Revenue Operations leader, then open every tool in `reference/tools.md`.** Say which one doesn't open.
+
+Your own wording is fine as long as the meaning is there (`reference/the-message.md`, "Company and Product Overview"). Only the Must lines can block the day. Should and Could lines never do (`reference/expectations.md`, "The Pass Rule"), and the Head of Sales passes the day, so you don't have to guess how you're doing.
+
+When Block 1 is done, ask me what's next.

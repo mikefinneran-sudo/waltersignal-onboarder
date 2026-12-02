@@ -1,0 +1,7 @@
+The folder doesn't say what to do when your headset fails or how to replace it, so I can't give you that answer. Equipment and home-office setup belong to People Operations (`reference/who-owns-what.md`, "What Each Title Owns"). Their example questions include "Can I expense a headset?", and the rule there is to ask them directly rather than the onboarder.
+
+- **Ask People Operations now.** Contact details aren't in this folder, so find them in Slack under their title (`reference/who-owns-what.md`, "Who Reports to Whom").
+- **Log it.** Add it to `reference/question-log.md` so it's on your list for the 4:00 PM check-in.
+- **Don't interrupt the Head of Sales in Slack for this.** That's only for the two urgent cases: a client is waiting on the line, or something went to a client by mistake (`reference/who-owns-what.md`, "How to Ask"). A broken headset isn't one of them.
+
+A headset is on the "have ready" list for the day (`reference/first-day.md`, "Before the Day Starts"), and the day includes meetings on Google Meet (`reference/meetings.md`). If it affects a meeting or the plan, say so at the check-in, and the Head of Sales moves the plan if you fall behind (`reference/first-day.md`, "If Something Goes Wrong").

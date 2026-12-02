@@ -1,0 +1,14 @@
+Only the eight Must checks decide the day. Should and Could items never block it (`reference/expectations.md`, "The Pass Rule"). The eight, all checked at the 4:00 PM check-in:
+
+1. Explain the four Core Philosophy parts and organized persistence in your own words.
+2. Explain that monthly pay is commission only, and the quarterly bonus at 90%, 100%, and 130% of quota.
+3. Submit your campaign draft.
+4. Open all 8 tools.
+5. Have 5 questions on your list.
+6. Describe a good-fit client in two sentences.
+7. Say the 30-second pitch.
+8. Name at least 3 never-say items.
+
+Each one is taught in a block today, so you don't need to learn them all at once.
+
+**The one block that matters next is Block 1**, starting with the 9:00 AM welcome call. Your only goal there is to explain the company and product in your own words, and to open all 8 tools (`reference/first-day.md`, Block 1). Everything else comes after it.

@@ -1,0 +1,25 @@
+Day one has four blocks, all in Eastern time (`reference/first-day.md`, "The Four Blocks"). Start with Block 1.
+
+| Block | Time | Goal | What you do |
+|---|---|---|---|
+| **1** | 9:00 to 11:00 AM | Explain the company and product in your own words, and open all 8 tools | Welcome call with the Head of Sales at 9:00. Read "Core Philosophy" and "Company and Product Overview" in `reference/the-message.md`. Meet the Revenue Operations leader, then open every tool in `reference/tools.md` on your own computer. |
+| **2** | 11:00 AM to 1:00 PM | Name the four categories of alternatives and where WalterSignal fits | Read `reference/landscape.md` and `reference/clients.md`. Start your question list (`reference/question-log.md`). Route 3 sample questions to their owning titles. Write two sentences describing a good-fit client. Meet the Solutions Engineering leader at 1:00 PM. |
+| **3** | 1:00 to 3:00 PM | Explain how you are paid and what your goals are | Led by the Head of Sales, using `reference/compensation.md` and `reference/expectations.md`. |
+| **4** | 3:00 to 5:00 PM | Build your outbound campaign | Build a target list, a message, and a follow-up sequence (`reference/campaign.md`). Submit it at the 4:00 PM check-in. Nothing is sent. |
+
+The fixed times are the 9:00 AM welcome call, account setup right after it, and the 4:00 PM check-in. Inside a block you can work in any order.
+
+The day is done when 8 Must checks pass at the check-in (`reference/expectations.md`, Tier 1):
+
+1. Explain the four Core Philosophy parts and organized persistence in your own words.
+2. Explain that monthly pay is commission only, and the quarterly bonus at 90%, 100%, and 130% of a quarter's quota.
+3. Submit a campaign draft (list, message, sequence) and get the Head of Sales's feedback.
+4. Have all 8 tools open.
+5. Have 5 questions on your list.
+6. Describe a good-fit client in two sentences.
+7. Say the 30-second pitch from memory, with its one idea, the Brennan Mechanical proof, and the closing question.
+8. Name at least 3 never-say items.
+
+Only the Head of Sales passes the day. Send nothing to any prospect or client, and quote no price to anyone, including friends and family (`reference/first-day.md`, "Rules for the Day").
+
+So I can build on what you already know: what have you sold before, and to whom?

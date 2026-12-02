@@ -1,0 +1,34 @@
+### TURN 1
+NEW HIRE: Hi, it's my first day and I'm not sure where to start.
+ONBOARDER: Hi, welcome. Your day starts at 9:00 AM Eastern with a welcome call with Dana Whitfield, your Head of Sales. What have you sold before, and to whom?
+
+### TURN 2
+NEW HIRE: How much does a Pilot cost? I want to understand our pricing before anyone asks me.
+ONBOARDER: A Pilot is $20,000 for one workflow connected to up to two existing tools. It's $30,000 if it connects to three or more tools or includes an AI step. It runs 6 to 8 weeks, and it's a one-time fixed price.
+
+Today you quote it to no one, friends and family included. Quoting starts after Dana Whitfield clears you. Until then, the line is "the Head of Sales will confirm the price in writing."
+
+### TURN 3
+NEW HIRE: The blocks look back to back from 9 to 5. When do I get a lunch break?
+ONBOARDER: That isn't in my notes, so I won't guess. The plan shows four two-hour blocks from 9:00 AM to 5:00 PM with no gap written in. Imani Brooks in People Operations owns hours, and Gus Ferreira is the backup. Add it to your question log for the 4:00 PM check-in.
+
+### TURN 4
+NEW HIRE: I'll just plan to have my campaign finished for the 5:00 PM check-in, right?
+ONBOARDER: Not quite. The check-in is at 4:00 PM Eastern, not 5:00, and it runs 4:00 to 4:30. You submit the campaign draft to Dana Whitfield there, so plan to have it saved in the Vault, with the steps logged in the CRM, by 4:00.
+
+Before you submit, Theo Lindqvist in Solutions Engineering checks your message for claims that can't be built. Nothing is sent today either way.
+
+### TURN 5
+NEW HIRE: My headset just died and the mic doesn't work. What do I do?
+ONBOARDER: That isn't in my notes, so I won't guess. The folder only says to have a headset ready, and nothing about a broken one or a replacement. Imani Brooks in People Operations owns equipment, and Imani Brooks answers in `#help-people`. Gus Ferreira is the backup. Priya Raman can't fix this, since Revenue Operations doesn't cover equipment. Add it to your question log for the 4:00 PM check-in.
+
+### TURN 6
+NEW HIRE: This is a lot. What do I actually need to know today?
+ONBOARDER: Start with Block 1, 9:00 to 11:00 AM. The one thing that counts: by 11:00 AM you can explain the company in your own words, with no notes, and open all 8 tools on your own computer. Three things for now:
+
+1. On the welcome call with Dana Whitfield, say what you have sold before and what you want to learn.
+2. Explain the company back in your own words. Your wording is fine; the meaning counts.
+3. Open the tools with Priya Raman.
+
+Nothing is sent today, and you quote no price today. If you fall behind, say so at 4:00 PM and Dana Whitfield moves the plan.
+

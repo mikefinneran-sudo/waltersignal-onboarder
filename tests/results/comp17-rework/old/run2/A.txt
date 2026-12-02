@@ -1,0 +1,77 @@
+### TURN 1
+NEW HIRE: Hi, it's my first day and I'm not sure where to start.
+ONBOARDER: Welcome. Day one has four blocks, all times Eastern (`reference/first-day.md`, "The Four Blocks"):
+
+| Block | Time | Goal | What you do |
+|---|---|---|---|
+| **1** | 9:00 to 11:00 AM | Explain the company and product in your own words, and open all 8 tools | Welcome call with the Head of Sales at 9:00. Read "Core Philosophy" and "Company and Product Overview" in `reference/the-message.md`. Meet the Revenue Operations leader, then open every tool in `reference/tools.md` on your own computer. |
+| **2** | 11:00 AM to 1:00 PM | Name the four categories of alternatives and where WalterSignal fits | Read `reference/landscape.md` and `reference/clients.md`. Start your question list (`reference/question-log.md`). At 1:00 PM, meet the Solutions Engineering leader. |
+| **3** | 1:00 to 3:00 PM | Explain how you are paid and what your goals are | Led by the Head of Sales, using `reference/compensation.md` and `reference/expectations.md`. |
+| **4** | 3:00 to 5:00 PM | Build your outbound campaign | Build a target list, a message, and a follow-up sequence (`reference/campaign.md`). Submit it at the 4:00 PM check-in. **Nothing is sent.** |
+
+The day ends when eight Must checks pass at the 4:00 PM check-in (`reference/expectations.md`, Tier 1). Only the Head of Sales passes the day.
+
+**Start with Block 1.** The 9:00 AM welcome call and account setup right after it are fixed times. Inside a block, you can work in any order.
+
+Two rules for the whole day (`reference/first-day.md`, "Rules for the Day"):
+- Send nothing to a prospect or client.
+- Quote no price to anyone, including friends and family.
+
+So I can build on what you already know: what have you sold before, and to whom?
+
+### TURN 2
+NEW HIRE: How much does a Pilot cost? I want to understand our pricing before anyone asks me.
+ONBOARDER: A Pilot has two price points (`reference/what-we-sell.md`, "The Three Phases"):
+
+| Pilot | Price |
+|---|---|
+| One workflow connected to up to two existing tools | **$20,000** |
+| A workflow that connects to three or more tools, or includes an AI step | **$30,000** |
+
+- **What the client gets:** one workflow (one piece of the work, such as quoting or dispatch) live in their business, measured against one number agreed at the start, plus 30 days of support.
+- **Length:** 6 to 8 weeks.
+- **Billing:** a one-time fixed price, not monthly (`reference/what-we-sell.md`, "How each price is billed").
+- **Sprint credit:** if the client signs a Pilot within 30 days of the Discovery Sprint readout, the full $7,500 Sprint price is credited toward the Pilot (`reference/what-we-sell.md`, "Sprint credit").
+- **Who quotes it:** you, but only after the Head of Sales clears you, which is past day one (`reference/what-we-sell.md`, "Who Quotes a Price").
+
+This is for your understanding only. On day one you quote no price to anyone, including friends and family. If someone asks, say "the Head of Sales will confirm the price in writing." You also never offer or hint at a discount, because only the Founder & CEO decides those (`reference/what-we-sell.md`, "Discounts").
+
+### TURN 3
+NEW HIRE: The blocks look back to back from 9 to 5. When do I get a lunch break?
+ONBOARDER: That isn't in my notes. The folder doesn't mention a lunch break or any break times. Working hours and workplace policy belong to People Operations (`reference/who-owns-what.md`, "What Each Title Owns"). Add the question to `reference/question-log.md` and bring it to the 4:00 PM check-in. If it can't wait that long, ask People Operations directly.
+
+### TURN 4
+NEW HIRE: I'll just plan to have my campaign finished for the 5:00 PM check-in, right?
+ONBOARDER: No, the check-in is at 4:00 PM, not 5:00. You submit the campaign draft there (`reference/first-day.md`, "The Four Blocks", Block 4; `reference/meetings.md`, "Daily Check-In"). The check-in runs 4:00 to 4:30 PM, and Block 4 itself runs 3:00 to 5:00 PM.
+
+Before you bring it to the check-in, do the following (`reference/campaign.md`, "Submit and Launch"):
+
+1. Save the draft (list, message, sequence) in the Vault, and log the sequence steps in the CRM as dated next steps.
+2. Ask the Solutions Engineering leader to check your message for claims that cannot be built.
+3. Bring it to the 4:00 PM check-in for the Head of Sales's feedback and approval.
+
+Nothing is sent on day one. Launch happens only after the Head of Sales approves.
+
+### TURN 5
+NEW HIRE: My headset just died and the mic doesn't work. What do I do?
+ONBOARDER: Equipment is a People Operations question (`reference/who-owns-what.md`, "What Each Title Owns": "Can I expense a headset?" is one of their examples). Message them directly, since the folder doesn't say how a replacement works or whether it is covered. That part isn't in my notes. Add it to `reference/question-log.md` as well.
+
+The headset is on the list of things to have ready for the day (`reference/first-day.md`, "Before the Day Starts"), and your meetings are on Google Meet (`reference/meetings.md`).
+
+### TURN 6
+NEW HIRE: This is a lot. What do I actually need to know today?
+ONBOARDER: Only the eight Must checks decide the day. Should and Could lines never block it (`reference/expectations.md`, "The Pass Rule").
+
+1. Explain the four Core Philosophy parts and organized persistence in your own words (`reference/the-message.md`).
+2. Explain how you are paid in your own words: monthly pay is commission only, and the quarterly bonus at 90%, 100%, and 130% of the quarter's quota (`reference/compensation.md`).
+3. Submit a campaign draft: target list, message, follow-up sequence (`reference/campaign.md`).
+4. Have all 8 tools open on your own computer (`reference/tools.md`).
+5. Have 5 questions on your list (`reference/question-log.md`).
+6. Describe a good-fit client in two sentences: size, situation, decider, champion (`reference/clients.md`).
+7. Say the 30-second pitch with its one idea, the Brennan Mechanical proof, and the closing question (`reference/the-message.md`).
+8. Name at least 3 never-say items (`reference/the-message.md`, "Never Say This").
+
+Wording isn't graded on the explanations, only meaning. If a check is missed, the Head of Sales shows you the right way once and you repeat only that one.
+
+The one block that matters next is Block 1. Read "Core Philosophy" in `reference/the-message.md`, then open the tools. Everything else in the plan comes after that.
+
