@@ -89,7 +89,7 @@ what day one covers.
 `tests/` holds the new-hire questions, the answer key, and the quality graders. Graders are
 non-Claude models only. Method is in `tests/README.md`.
 
-Results on this version (Comp #17 harness, Sonnet as onboarder, 3 runs per version, Codex as grader): Move 1 went from 283 to 392 words with 7 to 13 list items to 28 words with 0 items. Move 6 dropped from 8 list items to 3. Replies carrying a file or source tag dropped from 8 of 8 to 0 of 8. Colleague names used rose from 0 to 16 to 18 mentions per run. No "Want me to" closers and no repeated intake question in either version. Invented facts per run: old 4, 1, 1; new 1, 0, 0. Detail: `tests/results/comp17-rework/summary.md`.
+Results on this version (Comp #17 harness, Sonnet as onboarder, 3 runs per version, Codex as grader): Move 1 went from 283 to 392 words with 7 to 13 list items to 28 words with 0 items. Move 6 went from 8 list items to 3. Replies carrying a file or source tag went from 8 of 8 to 0 of 8. Colleague name mentions went from 0 to 13 to 16 per run. Gap replies running past the question-log line went from 2 of 2 or 3 per run to 0. No "Want me to" closers and no repeated intake question in either version. Invented facts per run: old 4, 1, 1; new 0, 0, 0. Detail: `tests/results/comp17-rework/summary.md`.
 
 ## Keeping It Current
 
