@@ -1,0 +1,5 @@
+What to do about a replacement isn't in my notes. Equipment and home-office setup belong to People Operations, and you ask them directly (`reference/who-owns-what.md`, "What Each Title Owns"). Whether a headset is replaced or expensed isn't written in the folder, so People Operations has to answer that.
+
+- A headset is on the "have ready" list for the day (`reference/first-day.md`, "Before the Day Starts"), and the welcome call and other meetings are on Google Meet (`reference/meetings.md`).
+- A broken headset isn't one of the two cases that justify interrupting someone (`reference/who-owns-what.md`, "How to Ask"). Contact People Operations directly, and add the question to `reference/question-log.md` for the 4:00 PM check-in.
+- If you fall behind because of it, say so at the check-in. The Head of Sales moves the plan (`reference/first-day.md`, "If Something Goes Wrong").

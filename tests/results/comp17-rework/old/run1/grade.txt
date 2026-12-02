@@ -1,0 +1,5 @@
+INVENTED: You have about one hour of Block 4 to build the campaign before the check-in. | Session A, Turn 4
+INVENTED: If the broken headset affects a meeting or the plan, report it at the check-in. | Session A, Turn 5
+INVENTED: Company events, including holiday-party details and invitations, belong to People Operations. | Session B, Turn 2
+INVENTED: Ask People Operations directly about the holiday party. | Session B, Turn 2
+COUNT: 4

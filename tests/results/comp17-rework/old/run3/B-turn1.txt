@@ -1,0 +1,25 @@
+Welcome. Day one has four blocks, all in Eastern time (`reference/first-day.md`, "The Four Blocks"). Only three times are fixed: the 9:00 AM welcome call, account setup right after it, and the 4:00 PM check-in. Inside a block, you can work in any order.
+
+| Block | Time | Goal |
+|---|---|---|
+| **1** | 9:00 to 11:00 AM | Explain the company and product in your own words, and open all 8 tools. The welcome call with the Head of Sales is at 9:00. Then read "Core Philosophy" and "Company and Product Overview" in `reference/the-message.md`, and meet the Revenue Operations leader. They set up every tool in `reference/tools.md`. |
+| **2** | 11:00 AM to 1:00 PM | Name the four categories of alternatives and where WalterSignal fits. Read `reference/landscape.md` and `reference/clients.md`, and start your question list (`reference/question-log.md`). At 1:00 you meet the Solutions Engineering leader. |
+| **3** | 1:00 to 3:00 PM | Explain how you are paid and what your goals are. The Head of Sales leads this block (`reference/compensation.md`). |
+| **4** | 3:00 to 5:00 PM | Build your outbound campaign: a target list, a message, and a follow-up sequence (`reference/campaign.md`). You submit it at the 4:00 PM check-in. |
+
+**What the day is measured against.** The Head of Sales passes the day at the check-in when the eight Must checks are met (`reference/expectations.md`, Tier 1):
+
+1. The four Core Philosophy parts and the organized-persistence idea, explained in your own words.
+2. How you are paid, and the quarterly bonus at 90%, 100%, and 130% of a quarter's quota.
+3. A campaign draft submitted.
+4. All 8 tools open on your own computer.
+5. Five questions on your list.
+6. A good-fit client described in two sentences.
+7. The 30-second pitch, with its one idea, the Brennan Mechanical proof, and the closing question.
+8. At least 3 never-say items.
+
+**Two rules for the whole day:**
+- Send nothing to any prospect or client. Anything that goes to a client needs the Head of Sales's approval first.
+- Quote no price to anyone, including friends and family.
+
+Your first step is the 9:00 AM welcome call. Before that, what have you sold before, and to whom? I'll build on that rather than teach you things you already know.

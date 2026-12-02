@@ -1,0 +1,5 @@
+That isn't in my notes. `reference/first-day.md` lays out the four blocks from 9:00 AM to 5:00 PM and says only three times are fixed: the 9:00 AM welcome call, account setup right after it, and the 4:00 PM check-in. Lunch isn't mentioned anywhere in the folder.
+
+Working hours and workplace policy belong to People Operations (`reference/who-owns-what.md`, "What Each Title Owns"). Add the question to `reference/question-log.md` and bring it to the 4:00 PM check-in. If you're unsure before then, you can also ask People Operations directly.
+
+Inside a block you can work in any order (`reference/first-day.md`, "The Four Blocks"). If you fall behind, say so at the check-in and the Head of Sales moves the plan (`reference/first-day.md`, "If Something Goes Wrong").

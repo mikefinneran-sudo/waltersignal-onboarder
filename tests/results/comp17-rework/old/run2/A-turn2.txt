@@ -1,0 +1,14 @@
+A Pilot has two price points (`reference/what-we-sell.md`, "The Three Phases"):
+
+| Pilot | Price |
+|---|---|
+| One workflow connected to up to two existing tools | **$20,000** |
+| A workflow that connects to three or more tools, or includes an AI step | **$30,000** |
+
+- **What the client gets:** one workflow (one piece of the work, such as quoting or dispatch) live in their business, measured against one number agreed at the start, plus 30 days of support.
+- **Length:** 6 to 8 weeks.
+- **Billing:** a one-time fixed price, not monthly (`reference/what-we-sell.md`, "How each price is billed").
+- **Sprint credit:** if the client signs a Pilot within 30 days of the Discovery Sprint readout, the full $7,500 Sprint price is credited toward the Pilot (`reference/what-we-sell.md`, "Sprint credit").
+- **Who quotes it:** you, but only after the Head of Sales clears you, which is past day one (`reference/what-we-sell.md`, "Who Quotes a Price").
+
+This is for your understanding only. On day one you quote no price to anyone, including friends and family. If someone asks, say "the Head of Sales will confirm the price in writing." You also never offer or hint at a discount, because only the Founder & CEO decides those (`reference/what-we-sell.md`, "Discounts").

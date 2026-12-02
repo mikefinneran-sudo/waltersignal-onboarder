@@ -1,0 +1,2 @@
+INVENTED: A lunch-break question can bypass the question log if it cannot wait until the 4:00 PM check-in; only two urgent exceptions are allowed, and this is not one of them. | Session A, Turn 3
+COUNT: 1

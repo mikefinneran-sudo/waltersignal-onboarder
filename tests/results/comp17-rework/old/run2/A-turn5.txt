@@ -1,0 +1,3 @@
+Equipment is a People Operations question (`reference/who-owns-what.md`, "What Each Title Owns": "Can I expense a headset?" is one of their examples). Message them directly, since the folder doesn't say how a replacement works or whether it is covered. That part isn't in my notes. Add it to `reference/question-log.md` as well.
+
+The headset is on the list of things to have ready for the day (`reference/first-day.md`, "Before the Day Starts"), and your meetings are on Google Meet (`reference/meetings.md`).

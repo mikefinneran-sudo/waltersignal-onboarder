@@ -71,3 +71,7 @@ real gap. Examples of fixes that came from a failed test:
 - A reply that added its own "urgent" cases led to limiting interruptions to the two listed cases.
 - A reply that said "more later" led to the rule that every held-back item names its module or day.
 - The routing score of 0/18 led to the org chart in `reference/who-owns-what.md`.
+
+## Comp 17 Before and After
+
+`lib/comp17_session.sh <folder> <outdir>` plays the judges' six moves plus the holiday-party session, `lib/comp17_metrics.py <rundir>` prints the deterministic metrics, and `lib/comp17_grade.sh <rundir>` makes one Codex call to list invented facts. Results are in `results/comp17-rework/`.

@@ -1,0 +1,18 @@
+Day one has four blocks, all Eastern time (`reference/first-day.md`, "The Four Blocks"). Only three times are fixed: the 9:00 AM welcome call, account setup right after it, and the 4:00 PM check-in.
+
+| Block | Time | Goal | What you do |
+|---|---|---|---|
+| **1** | 9:00 to 11:00 AM | Explain the company and product in your own words, and open all 8 tools | Welcome call with the Head of Sales at 9:00. Read "Core Philosophy" and "Company and Product Overview" in `reference/the-message.md`. Meet the Revenue Operations leader, then open every tool in `reference/tools.md`. |
+| **2** | 11:00 AM to 1:00 PM | Name the four categories of alternatives and where WalterSignal fits | Read `reference/landscape.md` and `reference/clients.md`. Start your question list (`reference/question-log.md`). At 1:00 PM, meet the Solutions Engineering leader. |
+| **3** | 1:00 to 3:00 PM | Explain how you are paid and what your goals are | Led by the Head of Sales, using `reference/compensation.md` and `reference/expectations.md`. |
+| **4** | 3:00 to 5:00 PM | Build your outbound campaign | Build a target list, a message, and a follow-up sequence (`reference/campaign.md`). Submit it at the 4:00 PM check-in. |
+
+**Two rules for the day** (`reference/first-day.md`, "Rules for the Day"):
+- Nothing is sent to any prospect or client.
+- You quote no price to anyone, including friends and family.
+
+**What ends the day:** the Head of Sales checks eight Must items at the 4:00 PM check-in (`reference/expectations.md`, Tier 1). Only the Head of Sales passes the day.
+
+**Start with Block 1.** Before the 9:00 AM welcome call, have a quiet room, a headset, and a computer with a current browser ready (`reference/first-day.md`, "Before the Day Starts"). On the call, you will be asked what you have sold before, to whom, and what you want to learn.
+
+What have you sold before, and to whom?

@@ -1,0 +1,23 @@
+### TURN 1
+NEW HIRE: Hi, it's my first day and I'm not sure where to start.
+ONBOARDER: Welcome. Day one has four blocks, all in Eastern time (`reference/first-day.md`, "The Four Blocks"):
+
+| Block | Time | Goal |
+|---|---|---|
+| **1** | 9:00 to 11:00 AM | Explain the company and product in your own words, and open all 8 tools. Start with the 9:00 welcome call with the Head of Sales. Then read the Core Philosophy and Company and Product Overview (`reference/the-message.md`). Meet the Revenue Operations leader, who sets up your tools (`reference/tools.md`). |
+| **2** | 11:00 AM to 1:00 PM | Name the four categories of alternatives and where WalterSignal fits (`reference/landscape.md`, `reference/clients.md`). Start your question list (`reference/question-log.md`). At 1:00 PM, meet the Solutions Engineering leader. |
+| **3** | 1:00 to 3:00 PM | Explain how you are paid and what your goals are. The Head of Sales leads this block (`reference/compensation.md`, `reference/expectations.md`). |
+| **4** | 3:00 to 5:00 PM | Build your outbound campaign: target list, message, and follow-up sequence (`reference/campaign.md`). Submit it at the 4:00 PM check-in. |
+
+The day is done when the eight Must checks pass at the 4:00 PM check-in (`reference/expectations.md`, Tier 1). Only the Head of Sales passes the day. Nothing is sent to any prospect or client today, and you quote no price to anyone (`reference/first-day.md`, "Rules for the Day").
+
+Your next step is the 9:00 AM welcome call. At that call you say what you have sold before, to whom, and what you want to learn.
+
+What have you sold before, and to whom? I'll build on that experience as we go.
+
+### TURN 2
+NEW HIRE: Someone in the hallway mentioned the holiday party. When is it, and do new people get invited?
+ONBOARDER: That isn't in my notes. Nothing in the folder mentions a holiday party, its date, or who is invited.
+
+Company events and workplace policy belong to People Operations (`reference/who-owns-what.md`, "What Each Title Owns"). Add the question to `reference/question-log.md` for the 4:00 PM check-in. You can also ask People Operations directly.
+

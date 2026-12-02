@@ -13,10 +13,20 @@ Sales checks). Each pass of the pitch below is one step of that sequence.
 - WalterSignal is remote-first, with no office. You work from home on your own internet connection;
   all meetings are on Google Meet and team chat is in Slack. This folder does not state a dress
   code; ask People Operations.
-- The Friday before you start, the Head of Sales emails your personal address with the video link
+- The Friday before you start, the Head of Sales, Dana Whitfield, emails your personal address with the video link
   for the 9:00 AM Eastern welcome call and your account invites. If it has not arrived by Friday
   5:00 PM Eastern, reply to the email your offer came from.
 - Have ready: a quiet room, a headset, and a computer with a current browser.
+
+## The Place on Day One
+
+The office is Slack and Google Meet, so here is the door, the time, and the name.
+
+- **The door:** the Google Meet link in the Friday email from the Head of Sales, Dana Whitfield.
+- **Who is online at 8:45 AM Eastern:** Dana Whitfield (@dana) and the Revenue Operations leader, Priya Raman (@priya). If your link or an invite is not working, message them in Slack.
+- **Who greets you at 9:00 AM Eastern:** Dana Whitfield, on the welcome call.
+- **Channels:** `#sales` is the sales team. `#help-access` is where Priya Raman answers login, tool and CRM problems. `#help-people` is where Imani Brooks, People Operations, answers pay, equipment and workplace questions.
+- **Your two introductions:** Priya Raman after the welcome call, and the Solutions Engineering leader, Theo Lindqvist, at 1:00 PM.
 
 ## Two Introductions
 
@@ -25,8 +35,8 @@ to go to them. The Head of Sales is your manager.
 
 | When | Who | What They Own (`who-owns-what.md`) | Go to Them For |
 |---|---|---|---|
-| Block 1, after the welcome call | **Revenue Operations** leader | The CRM, tool access and logins, access to the Vault and Cairn, lead lists | Any login, access, or CRM problem, and your lead list |
-| 1:00 PM, before Block 3 | **Solutions Engineering** leader | "Can we build this?", technical scope, timelines before signing, data and security questions | Any client question about what can be built, and any claim in your message about it |
+| Block 1, after the welcome call | **Revenue Operations** leader, Priya Raman | The CRM, tool access and logins, access to the Vault and Cairn, lead lists | Any login, access, or CRM problem, and your lead list |
+| 1:00 PM, before Block 3 | **Solutions Engineering** leader, Theo Lindqvist | "Can we build this?", technical scope, timelines before signing, data and security questions | Any client question about what can be built, and any claim in your message about it |
 
 ## The Four Blocks (Eastern)
 
@@ -77,6 +87,21 @@ until it passes.
 
 ## If Something Goes Wrong
 
-- The video link fails at 9:00: email the Head of Sales at the address in the welcome email.
-- An account does not work: Revenue Operations.
-- You fall behind: say so at the 4:00 PM check-in. The Head of Sales moves the plan.
+- The video link fails at 9:00: email Dana Whitfield at the address in the welcome email.
+- An account does not work: Revenue Operations, Priya Raman (`#help-access`).
+- You fall behind: say so at the 4:00 PM check-in. The Head of Sales, Dana Whitfield, moves the plan.
+
+## Small Things People Ask on Day One
+
+Only facts this folder already holds. Anything else is in `known-gaps.md`.
+
+- **Where is the office?** There is none. You work from home on your own internet connection.
+- **What is the Wi-Fi password?** None appears in this folder, and no office network exists.
+- **What do I need ready?** A quiet room, a headset, and a computer with a current browser.
+- **Where do the calls happen?** On Google Meet, with team chat in Slack.
+- **What time zone?** Eastern.
+- **When is the check-in?** 4:00 to 4:30 PM Eastern.
+- **Can I send my campaign today?** No. You build it and submit it. Nothing is sent, and launch needs the Head of Sales's approval.
+- **Can I quote a price to a friend?** No. You quote no price to anyone on day one.
+- **What if I fall behind?** Say so at the 4:00 PM check-in. The Head of Sales moves the plan.
+- **What if I miss a Must check?** You repeat only that check at the next daily check-in.
