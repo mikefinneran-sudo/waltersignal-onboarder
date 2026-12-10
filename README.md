@@ -1,5 +1,7 @@
 # WalterSignal Sales Executive Onboarder
 
+> **Also in this repo:** Clief Notes Comp 18 entry, the Side Business Planner, lives in [`the-planner/`](the-planner/). Start with [`the-planner/README.md`](the-planner/README.md).
+
 ## Start in Four Lines
 
 1. Create a Claude project.
