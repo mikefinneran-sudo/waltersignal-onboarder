@@ -18,3 +18,7 @@ One line to the user, then move on. The planner gives information and a pointer.
 
 - Do not tell users non-competes are banned. The FTC nationwide rule is not in effect (removed from the CFR February 11, 2026), so state law and the contract govern. Source: FTC, https://www.ftc.gov/legal-library/browse/rules/noncompete-rule, LIKELY.
 - Work made within the scope of a job can belong to the employer; whose tools and time were used matters. Source: US Copyright Office, Circular 30, https://www.copyright.gov/circs/circ30.pdf, LIKELY. Send overlap questions to an attorney.
+
+## Outside The United States
+
+The tax rows above are United States rules (IRS). Do not quote them to anyone outside the United States. Point to the national tax authority instead: United Kingdom, HM Revenue and Customs (gov.uk); Canada, Canada Revenue Agency (canada.ca); Australia, Australian Taxation Office (ato.gov.au); Ireland, Revenue (revenue.ie). Any other country: "your national tax authority". Status: Planner rule.
