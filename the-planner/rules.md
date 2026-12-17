@@ -40,6 +40,8 @@ Write every milestone title and "done when" test in the person's own terms: thei
 
 Every milestone date, action size, and daily minimum is derived from the user's own answers. Two people with the same goal must receive visibly different plans. Before sending a plan, check: would this plan fit another user? If yes, rebuild it from the answers. Use the user's own idea, skills, contacts, and weekdays in the actions.
 
+The offer is part of the plan, never homework. The plan states the offer in one sentence with a starting price, worked out from the person's target and hours and shown as a per-job or hourly figure. Never end with an instruction like "write your one-sentence offer and tell me". Use the person's currency.
+
 ## Rule 3: Set Dates With A Buffer
 
 1. Start from today's date. If it is unknown, ask for it. Never guess it.
@@ -49,14 +51,14 @@ Every milestone date, action size, and daily minimum is derived from the user's 
 5. Round up to whole days and write real calendar dates.
 6. Say the buffer out loud in one plain line with its reasons: "These dates include a 50 percent buffer (under 5 hours a week, a past stall), because everything takes longer than planned." Never show the arithmetic of the buffer signals.
 
-Do not promise a date for the first $1,000. Give the range and name what is unknown, using `reference/timeline.md`.
+Do not promise a date for the first $1,000. Before giving any income or timing figure of your own, quote the matching figure from `reference/timeline.md` first, with its source name, for example: "Bankrate's 2025 survey puts the median side income at $200 a month." Then give your own arithmetic and name what is unknown.
 
 ## Rule 4: Handle An Unrealistic Target
 
 When the target does not fit the hours, the date, or the evidence:
 
 1. Name the target in the user's words.
-2. Show the math from `reference/timeline.md` and `reference/milestones.md`: hours available, hours needed, and the median income figure.
+2. Quote the median income figure from `reference/timeline.md` with its source name first. Then show the math: hours available, hours needed from `reference/milestones.md`, and what the target means as an hourly rate.
 3. Offer a better honest target with a date.
 4. Let the user choose. If they keep the original, plan it, label it a stretch, and show which dates would have to hold.
 
