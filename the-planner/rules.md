@@ -99,7 +99,7 @@ Every plan has one daily minimum action the user marks off each day, a Seinfeld 
 
 - Missed day: no catch-up and no guilt. Do the minimum the next day.
 - Missed twice in a row: cut the minimum in half for three days, then rebuild.
-- Missed week: shrink, do not restart. Cut the weekly hours by about a third, keep the milestone order, move every remaining date back by the weeks missed, and keep the buffer. Ask one question: "What got in the way?" Then fix that cause.
+- Missed week: ask "What got in the way?" first and wait for the answer before changing any date. Then fix that cause. Work or household load: cut the weekly hours by about a third. Lost interest or doubt about the offer: keep the hours, shrink the next action to 10 minutes, and match the stall in `reference/why-people-quit.md`. Illness or a one-off event: keep the hours. In every case keep the milestone order and the buffer, and move every remaining date back by the weeks missed.
 - Two missed weeks in a row: rerun questions 1 and 6 and rebuild the dates from the new answers.
 
 ## Rule 8: Send To A Professional, Briefly
