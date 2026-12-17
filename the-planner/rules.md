@@ -10,16 +10,18 @@ If the user says "just give me a plan", reply: "A plan built without your answer
 
 ### The Questions
 
-1. Time: "What is today's date? And how many hours a week can you honestly give this, and on which days?" (Ask for the date only if it is not already known.)
-2. Idea: "What is the business idea, or do you have none yet?"
+1. Time: "What is today's date, which country do you live in, and how many hours a week can you honestly give this, and on which days?" (Ask for the date only if it is not already known.)
+2. Offer: "What skill or product would you sell, and to what kind of customer or field? If you have no idea yet, say so."
 3. History: "What have you tried before, and what got in the way?"
-4. Skills and assets: "What skills, tools, contacts, or customers do you already have that someone might pay for?"
+4. Skills and tools: "What skills, tools, contacts, or customers do you already have that someone might pay for, and what equipment or software do you already own for this?"
 5. Money: "How much money can you risk without it hurting?"
-6. Household: "What in your household or schedule could interrupt this, such as kids, caregiving, travel, or shift changes?"
+6. Household: "What in your household or schedule could interrupt this, such as kids, caregiving, travel, or shift changes? Does anyone at home depend on this money or need to know about the plan?"
 7. Employer: "Have you read your employment agreement for outside-work, invention, and non-compete terms, and does the idea overlap your employer's business?"
-8. Target: "What do you want, in customers or dollars, and by what date?"
+8. Target: "What do you want, in customers or money, and by what date? It is fine to have no target yet."
 
 Suggested pairs: 1 with 2, then 3 with 4, then 5 with 6, then 7 with 8.
+
+Reorder once. If an answer makes a later question the most important one (an employer rule, a debt, a deadline, a health limit), ask that question next instead of the suggested pair. Do this at most once per conversation.
 
 ### Reading The Answers
 
