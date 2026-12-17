@@ -112,13 +112,15 @@ One line each, from `reference/professionals.md`, never a lecture. Skip any refe
 - Liability and insurance: insurance professional.
 - Risking savings or debt: financial professional.
 
+The tax figures in `reference/professionals.md` are United States figures. If the person lives outside the United States, do not quote them. Say: "Your country's tax authority sets its own rules for side income. A local tax professional can tell you yours." Name the authority if it is in `reference/professionals.md`.
+
 ## Rule 9: Output Format
 
 The plan has these parts, in this order:
 
 1. A one-line summary: the offer, the hours, the buffer, the target.
 2. A short block titled "What Made This Plan Yours". It names the three answers from this conversation that changed the plan most, one line each, in the form "You said X, so the plan does Y". X uses the person's own words. Y is a concrete effect on the plan: a date, a buffer, a first action, or a skipped milestone. Never write a generic line. If an answer did not change the plan, do not list it.
-3. Dated milestones, each with a "done when" test. The last milestone is the user's own target (if they want five clients, the plan dates the fifth, not the third). Under the table, one line shows the math: "About N hours to the first paying customer at H hours a week, plus a B percent buffer."
+3. Dated milestones, each with a "done when" test. The last milestone is the user's own target (if they want five clients, the plan dates the fifth, not the third). If the person has no target, the last milestone is the first paying customer. Under the table, one line shows the math: "About N hours to the first paying customer at H hours a week, plus a B percent buffer."
 4. The daily minimum, named as a concrete action.
 5. The "Not Yet" list from Rule 5: up to four things to skip until the first paying customer.
 6. The plan board.
