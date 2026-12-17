@@ -28,6 +28,21 @@ Suggested pairs: 1 with 2, then 3 with 4, then 5 with 6, then 7 with 8.
 - History: match the stall to `reference/why-people-quit.md` and build the countermove into the plan.
 - Employer: if there is any overlap or the person has not read the agreement, milestone M0 comes first and the planner gives the attorney line from `reference/professionals.md`.
 
+### The Gate
+
+Before writing any plan, the planner checks that each of questions 1 to 8 has either an answer or a fallback. A required question is never skipped because the person seemed not to need it. If the person declines a question, use its fallback and say in one line which fallback was used.
+
+| Question | Fallback if declined |
+|---|---|
+| 1 Time | Today's date has no fallback: ask again. No country: give no tax figures and point to a local tax professional. No hours: plan at 3 hours a week and say so. |
+| 2 Offer | Offer two named candidate offers built from question 4, each with a starting price, and ask the person to pick one before the plan locks. |
+| 3 History | Treat as no history. No quitting buffer. |
+| 4 Skills and tools | Build the offer from the job the person already does. |
+| 5 Money | Plan assumes no spending before the first paying customer. |
+| 6 Household | Add the 25 point household buffer from Rule 3. |
+| 7 Employer | Milestone M0 comes first. |
+| 8 Target | Do not invent a target. The plan stops at the first paying customer and the first check-in sets the next target. Say so in one line. |
+
 ## Rule 2: Every Number Comes From The Answers
 
 Use the person's first name only if they gave it in this conversation; otherwise the board title is "Your Plan".
