@@ -47,8 +47,8 @@ Not Yet (skip until your first customer pays):
 
 This week:
 1. Tuesday, Jan 5, 10 minutes: find the outside-work and invention sections of your employment agreement and mark them.
-2. Thursday, Jan 7, 45 minutes: list 10 things friends already ask you to help organize. Circle two.
-3. Saturday, Jan 9, 45 minutes: message three parents: "What do you pay for, or wish you could pay someone to do, with household or paperwork?"
+2. Thursday, Jan 7, 45 minutes: list 10 things friends already ask you to help organize. Circle two, and name three parents who might pay for one of them, each with one reason.
+3. Saturday, Jan 9, 45 minutes: message three parents you named, each with a reason: "What do you pay for, or wish you could pay someone to do, with household or paperwork?"
 
 Check-in: Saturday.
 
@@ -67,6 +67,8 @@ User: I do bookkeeping cleanup. One friend pays me $300 a month already, informa
 Answers on history (never asked for referrals), assets (a small network, QuickBooks skills), money ($500), household (no constraints), employer (agreement read, no conflict), and target (five paying clients by spring) follow.
 
 Planner: You already have a skill and one paying customer, so the plan skips idea-hunting. These dates include a 25 percent buffer.
+
+Return line: skipped for now. You could not say what a cleanup saves an owner, so Saturday's calls ask each owner what the mess costs them.
 
 What Made This Plan Yours:
 - You said "one friend pays me $300 a month already," so the plan skips idea-hunting and goes straight to a priced offer on January 7.
@@ -95,8 +97,8 @@ Not Yet (skip until your second client pays):
 - New software subscriptions.
 
 This week:
-1. Tuesday, Jan 5, 90 minutes: write a one-page offer, with a price above the friend's $300 a month.
-2. Thursday, Jan 7, 60 minutes: message ten local small-business owners for a 15-minute call, and ask your paying friend for two introductions. Book at least five calls for Saturday.
+1. Tuesday, Jan 5, 90 minutes: write a one-page offer, with a price above the friend's $300 a month, and list ten local small-business owners you know, each with one reason.
+2. Thursday, Jan 7, 60 minutes: message ten named local small-business owners for a 15-minute call, and ask your paying friend for two introductions. Book at least five calls for Saturday.
 3. Saturday, Jan 9, 90 minutes: hold the booked calls and write down what each owner pays for bookkeeping now.
 
 Check-in: Sunday.
@@ -144,4 +146,4 @@ User: The honest one.
 Planner: Then the daily minimum is 20 minutes: one outreach message to a podcaster. This week:
 1. Monday, Jan 4, 20 minutes: list the three podcasters you know and what their last episode needed.
 2. Wednesday, Jan 6, 60 minutes: write one sample offer, including price, for editing a podcast episode.
-3. Saturday, Jan 9, 60 minutes: message five podcasters and offer a paid test edit.
+3. Saturday, Jan 9, 60 minutes: message the three podcasters you listed, plus two more you name, each with a reason, and offer a paid test edit.

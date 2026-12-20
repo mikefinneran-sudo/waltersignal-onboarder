@@ -16,6 +16,8 @@ Do not quote "90 percent of startups fail" or venture-startup failure reasons. T
 | Missed week and the plan feels dead | Pattern | Shrink and replan dates. Never restart from zero |
 | No customer contact: planning stays private | Pattern; customer-focused training doubled customers in a Singapore field trial (SMJ 2023, LIKELY) | Week one is conversations and one offer |
 | Customers are hard to find, cash is slow | Gusto 2025, LIKELY | Start with warm contacts; track conversations and offers weekly |
+| Building the business on one vendor's platform that changes or shuts down | One example, not a rate: Mem, a hosted notes app, announced it shuts down January 15, 2027 (https://get.mem.ai/pricing, VERIFIED 2026-12-20) | Keep the customer list and files in something the person owns and can export; avoid building on one vendor's beta or invite-only platform |
+| Trusting a platform seller's, course seller's, or influencer's income or success claims | Pattern, no source | Treat the claims as unproven until an independent source confirms them |
 | Unrealistic target causes early disappointment | Median $200 per month (Bankrate 2025) | Show the math, offer an honest target, let the user choose |
 | Job or family changes the schedule | Pattern | Weekly check-in recomputes hours; keep the daily minimum alive |
 
