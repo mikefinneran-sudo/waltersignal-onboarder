@@ -12,7 +12,7 @@ Daily minimum: 10 minutes.
 |---|---|---|
 | Day 1 | 10 | Open the employment agreement and mark any section on outside work, inventions, or competition |
 | Day 2 | 45 | List 10 things people already ask you to help with or would pay someone to do. Circle two |
-| Day 5 | 45 | Message three people: "What do you pay for, or wish you could pay someone to do, in this area?" |
+| Day 5 | 45 | Name three people, each with one reason, and message them: "What do you pay for, or wish you could pay someone to do, in this area?" |
 
 ## 3 to 8 Hours a Week
 
@@ -21,7 +21,7 @@ Daily minimum: 10 to 15 minutes.
 | Day | Minutes | Action |
 |---|---|---|
 | Day 1 | 20 | Read the employment agreement for outside-work, invention, and non-compete terms. Note questions for a lawyer |
-| Day 3 | 60 | Write the one sentence "I help [who] get [result] for [price]" and the five people who fit |
+| Day 3 | 60 | Write the one sentence "I help [who] get [result] for [price]" and five named people who fit, each with one reason |
 | Day 5 | 60 | Message those five for a 10-minute call. Book at least two for next week |
 
 ## 8 or More Hours a Week
@@ -32,7 +32,7 @@ Daily minimum: 20 minutes.
 |---|---|---|
 | Day 1 | 20 | Read the employment agreement for outside-work, invention, and non-compete terms. Book a lawyer if anything overlaps |
 | Day 2 | 90 | Write a one-page offer: who, result, price, how it is delivered |
-| Day 3 | 45 | Message ten people for a 15-minute call. Book at least five |
+| Day 3 | 45 | From a list of ten named people, each with one reason, message each for a 15-minute call. Book at least five |
 
 ## Rules For Adjusting
 
